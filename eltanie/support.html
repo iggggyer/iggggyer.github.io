@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ELTANIE サポート | Support</title>
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#232527;background:#ffffff;font:1rem/1.75 -apple-system,BlinkMacSystemFont,"Hiragino Sans",sans-serif;overflow-wrap:anywhere}
+header{background:#2e3133;color:#ffffff;border-bottom:3px solid #ffce00}
+.wrap{width:min(100% - 40px,700px);margin:auto}
+.bar,.brand,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bar{justify-content:space-between;padding:20px 0}
+.brand{font:600 1.18rem -apple-system,BlinkMacSystemFont,sans-serif;letter-spacing:.065em}
+img{border-radius:23%}
+a{color:#324d62;text-underline-offset:4px}
+nav{gap:0}
+nav a{color:#e0e2e4;text-decoration:none;padding:9px 12px;font-size:.94rem}
+html[lang=ja] a[hreflang=ja],html[lang=en] a[hreflang=en]{color:#fff;border-bottom:2px solid #ffce00}
+h1{font-size:1.75rem;margin:1.25em 0 .65em;line-height:1.35}
+h2{font-size:1.25rem;margin:1.6em 0 .55em}
+h3{font-size:1rem;margin:1.25em 0 .2em;color:#34383b}
+p{margin:.25em 0 .75em}
+.contact{background:#f4f5f5;border-left:4px solid #ffce00;padding:16px 20px;border-radius:0 12px 12px 0}
+.contact h2{font-size:1.06rem;margin:0}
+.contact a{display:inline-block;padding:7px 0;font-weight:600}
+.contact p{margin:0;font-size:.94rem}
+details{border-top:1px solid #d9dcde}
+summary{list-style:none;display:flex;align-items:center;gap:14px;cursor:pointer;font-weight:600;line-height:1.5;padding:17px 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";margin-left:auto;font-size:1.3rem;color:#42474a;line-height:1}
+details[open] summary:after{content:"−"}
+details[open]{padding-bottom:15px}
+details[open] summary{color:#34383b}
+footer{border-top:1px solid #d9dcde;padding:24px 0 44px;color:#52575a;font-size:.85rem}
+@media(max-width:400px){.bar{padding:14px 0;gap:5px}.brand{font-size:1rem;gap:8px}.brand img{width:38px;height:38px}nav a{padding:10px 6px;font-size:.875rem}.wrap{width:calc(100% - 32px)}}
+main.wrap{padding-bottom:32px}.contact{margin:24px 0}footer.wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+</style>
+<script>
+const q=new URLSearchParams(location.search).get('lang');
+const locale=['ja','en'].includes(q)?q:(/^ja/i.test(navigator.language)?'ja':'en');
+document.documentElement.lang=locale;
+document.documentElement.className='localized';
+document.title='ELTANIE '+(locale==='ja'?'サポート':'Support');
+</script>
+<style>.localized[lang=ja] article[lang=en],.localized[lang=en] article[lang=ja]{display:none}</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><img src="icon.png" alt="" width="52" height="52">ELTANIE</div>
+<nav aria-label="Language"><a href="?lang=ja" lang="ja" hreflang="ja">日本語</a><a href="?lang=en" lang="en" hreflang="en">English</a></nav>
+</div></header>
+<main class="wrap">
+<article lang="ja">
+<h1>サポート</h1>
+<p>ELTANIE（エルタニー）は、写真や動画にひとこと添えて、日付や場所から振り返れる日記アプリです。</p>
+<h2>最初の記録を作る</h2>
+<p>画面下の「＋」をタップし、「写真・動画を選択」または「カメラで撮影」から1点を選びます。日時と地図のピンを確認し、必要に応じてタイトルやメモを入力して、右上のチェックマークで保存します。</p>
+<p>記録を開き、下段のカレンダーや地図をタップすると、そのパネルが上段に移ります。写真や動画をもう一度大きく見るには、下段の写真や動画をタップします。</p>
+<h2>記録を探す</h2>
+<p><strong>カレンダー</strong>　画面下のカレンダーで撮影日を選ぶと、その日の記録が並びます。記録の上段にあるカレンダーでは、点の付いた日をタップして移動できます。</p>
+<p><strong>地図</strong>　位置情報のある記録を写真で表示します。数字の付いた写真をタップすると、近くの記録から選べます。</p>
+<p><strong>検索と分類</strong>　虫眼鏡からタイトル・メモ・場所名・タグの一部で検索できます。編集画面の「タグ」でコレクションやタグを付けると、画面右下の分類アイコンからまとめて見られます。</p>
+<h2>よくある質問</h2>
+<details><summary>写真の場所が撮影した場所と違うのはなぜですか？</summary>
+<p>撮影場所が読み取れない場合、許可があれば登録時の現在地を使います。鉛筆アイコンで編集し、地図を上段に移して地図の編集ボタンを開きます。正しい場所を中央に合わせて「中央にピンを置く」を選ぶか、「位置を解除」して保存してください。場所名だけを変えてもピンは動きません。</p>
+</details>
+<details><summary>動画の音を出すには？</summary>
+<p>動画を上段に移し、再生ボタンの横のスピーカーをタップしてミュートを解除します。</p>
+</details>
+<details><summary>下書きや削除した記録はどこにありますか？</summary>
+<p>設定の「下書き」で自動保存された内容を開き、編集を再開できます。削除した記録は設定の「ゴミ箱（30日）」から30日以内に戻せます。完全に削除した記録はゴミ箱から戻せません。</p>
+</details>
+<details><summary>無料版の20件には何が含まれますか？</summary>
+<p>保存済みの記録を数えます。同じ記録を複数のコレクションに入れても1件です。下書きとゴミ箱は含みません。</p>
+<p>20件以上になると、新規記録の保存とゴミ箱からの個別復元が止まります。同期やバックアップ復元で20件を超えても記録は消えず、閲覧・編集・下書き・同期・バックアップは引き続き使えます。19件以下にすると再び保存・個別復元できます。</p>
+</details>
+<details><summary>記録数を無制限にするには？</summary>
+<p>設定の「記録数と購入」で価格を確認し、「無制限にする」をタップします。一度の購入で件数制限がなくなります。定期購入はありません。その他の機能は無料で使えます。</p>
+</details>
+<details><summary>購入済みの無制限版を復元するには？</summary>
+<p>購入時と同じApple AccountでApp Storeにサインインし、ネットに接続して設定の「記録数と購入」から「購入を復元」をタップします。日記のデータを移すには、iCloud同期またはバックアップを使います。</p>
+</details>
+<details><summary>iCloudで同期するには？</summary>
+<p>同じApple AccountでiCloudにサインインした各端末で、設定の「iCloud同期」をオンにします。記録、写真・動画、コレクション、タグ、ゴミ箱が同期されます。下書きは同期されません。変更が競合すると対象の同期が保留されます。設定で状態を確認してください。</p>
+</details>
+<details><summary>バックアップを作成・復元するには？</summary>
+<p>設定の「バックアップと復元」から「バックアップを作成」を選び、ファイルを安全な場所に保存します。下書き、ゴミ箱、設定も含まれます。<strong>ファイルは暗号化されていません。</strong></p>
+<p>復元前にiCloud同期をオフにし、「ファイルから復元」で .pdiary ファイルを選びます。「置き換えて復元」を押すと端末内のデータと設定が置き換わります。復元前のデータは同じ画面から書き出せます。復元後も同期はオフです。</p>
+</details>
+<section class="contact"><h2>お問い合わせ</h2><p>お困りのときは、端末の機種、iOSのバージョン、問題が起きたときの操作をお知らせください。日記やバックアップの添付は不要です。</p><a href="mailto:roatools.support@icloud.com">roatools.support@icloud.com</a></section>
+<p><a href="privacy.html?lang=ja">プライバシーポリシー</a></p>
+</article>
+<article lang="en">
+<h1>Support</h1>
+<p>ELTANIE is a photo journal. Add a note to a photo or video, then revisit the moment by date or place.</p>
+<h2>Create your first entry</h2>
+<p>Tap + at the bottom and choose “Choose photo or video” or “Take a photo or video.” Use one photo or video per entry. Check the date, time and map pin, add an optional title or note, then tap the checkmark at the top right to save.</p>
+<p>Open an entry and tap the calendar or map below the photo to bring it to the top. Tap the smaller photo or video to bring it back.</p>
+<h2>Find an entry</h2>
+<p><strong>Calendar</strong> — Tap the calendar tab and select a date to see entries taken that day. When the calendar is at the top of an entry, tap a date with a dot to open an entry or choose from several.</p>
+<p><strong>Map</strong> — Entries with coordinates appear as thumbnails. Tap a numbered thumbnail to choose from nearby entries.</p>
+<p><strong>Search and organize</strong> — Tap the magnifying glass and type part of a title, note, place name or tag. While editing, tap Tags to assign collections and tags. Browse them in the Organize tab at the bottom right.</p>
+<h2>Frequently asked questions</h2>
+<details><summary>Why is the pin in the wrong place?</summary>
+<p>If the file has no readable location, ELTANIE may use your current location when you add it, with permission. Tap the pencil, move the map to the top and open the map editor. Center the map on the correct spot and place the pin there, or tap Remove location. Save your changes. Editing the place name alone does not move the pin.</p>
+</details>
+<details><summary>How do I hear a video?</summary>
+<p>Bring the video to the top and tap the speaker next to the play button to unmute it.</p>
+</details>
+<details><summary>Where are drafts and deleted entries?</summary>
+<p>Open Drafts in Settings to resume an automatically saved edit. Open Trash (30 Days) in Settings to restore an entry within 30 days of deletion. Permanently deleted entries cannot be recovered from Trash.</p>
+</details>
+<details><summary>What counts toward the free limit of 20?</summary>
+<p>Each saved entry counts once, even if it belongs to several collections. Drafts and entries in Trash do not count.</p>
+<p>With 20 or more entries, you can’t save a new entry or restore individual entries from Trash. If sync or a backup restore takes you over 20, you keep all your entries. You can still view, edit, save drafts, sync and back up. Reduce the count to 19 or fewer to save or restore another entry.</p>
+</details>
+<details><summary>How do I unlock unlimited entries?</summary>
+<p>In Settings, find Entries and Purchases, check the price and tap Unlock Unlimited Entries. A one-time purchase removes the limit. There is no subscription. All other features are free.</p>
+</details>
+<details><summary>How do I restore my purchase?</summary>
+<p>Sign in to the App Store with the Apple Account used for the purchase and connect to the internet. In Settings, go to Entries and Purchases and tap Restore Purchases. To transfer your journal data, use iCloud Sync or a backup.</p>
+</details>
+<details><summary>How do I sync with iCloud?</summary>
+<p>Sign in to iCloud with the same Apple Account on each device and turn on iCloud Sync in Settings. Entries, photos, videos, collections, tags and Trash sync across devices. Drafts stay local. Sync pauses for conflicting changes. Check the status in Settings.</p>
+</details>
+<details><summary>How do I back up or restore my journal?</summary>
+<p>In Settings, open Backup and Restore, tap Create Backup and save the file somewhere secure. It includes drafts, Trash and settings. <strong>The backup file is unencrypted.</strong></p>
+<p>Turn off iCloud Sync before restoring. Tap Restore from File and select a .pdiary file. Replace and Restore replaces your local data and settings. You can export the previous data from the same screen. Sync stays off after restoration.</p>
+</details>
+<section class="contact"><h2>Contact support</h2><p>Include your device model, iOS version and the steps that led to the problem. Please leave out journal entries and backup files.</p><a href="mailto:roatools.support@icloud.com">roatools.support@icloud.com</a></section>
+<p><a href="privacy.html?lang=en">Privacy Policy</a></p>
+</article>
+</main>
+<footer class="wrap"><span>© ROA TOOLS</span><span>ELTANIE</span></footer>
+</body></html>
